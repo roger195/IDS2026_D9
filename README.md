@@ -44,14 +44,14 @@ The raw data is not in this repository because it is too large (see `.gitignore`
 
 ## How to repeat the analysis
 
-1. Install Python 3 with `duckdb==1.5.6` (this exact version), `pandas`, `numpy`, `scikit-learn`, `matplotlib` and `jupyter`.
+1. Install Python 3 with `duckdb==1.5.6` (this exact version), `pandas`, `numpy`, `scikit-learn`, `matplotlib`, `xgboost` and `jupyter`.
 2. Create a MotherDuck account, generate an access token and save it in the environment variable `MOTHERDUCK_TOKEN`. Team members can join our MotherDuck organisation and use the existing shares, then go straight to step 7.
 3. Put the raw data into a local `data/` folder:
    - the radar CSV files in `data/Kiirustablood_arhiiv_2/` (one file per sign; the file name is the sign label),
    - `TV_kiirustabloo.csv`,
    - the weather files `air-temperature-2526.csv`, `wind-speed-2526.csv`, `percipitation-2526.csv` and `sunshine-duration-2526.csv`.
 4. Run `import_radar_info.ipynb` to create `radarid_db` and `radarid_share`.
-5. Run part 1 of `data_prep.ipynb` ("Creating a database") to create `idsprojectdb` and `idsproject_share`. This code is stored in Markdown cells because it only needed to run once. Copy it into code cells to run it again.
+5. Run part 1 of `data_prep.ipynb` ("Creating a database") to create `idsprojectdb` and `idsproject_share`. This code is stored in Markdown cells because it only needed to run once. Change them into code cells to run it again.
 6. Run `hourly_aggregation.ipynb` to create `hourly_db`, then part 2 of `data_prep.ipynb` ("Adding weather data") to create `hourly_with_weather` and `hourly_with_weather_share`.
 7. Run `IDS2026_HW10/IDS2026_HW10.ipynb`. It loads `hourly_with_weather_share.main.all_data` (153,683 sign-hours after dropping rows with missing values), splits the data by time (training before 1 May 2026, testing from 1 May 2026), and trains and evaluates the models.
 
