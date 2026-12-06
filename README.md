@@ -45,7 +45,7 @@ The raw data is not in this repository because it is too large (see `.gitignore`
 ## How to repeat the analysis
 
 1. Install Python 3 with `duckdb==1.5.6` (this exact version), `pandas`, `numpy`, `scikit-learn`, `matplotlib`, `xgboost` and `jupyter`.
-2. Create a MotherDuck account, generate an access token and save it in the environment variable `MOTHERDUCK_TOKEN`. Team members can join our MotherDuck organisation and use the existing shares, then go straight to step 7.
+2. Create a MotherDuck account, generate an access token and save it in the environment variable `MOTHERDUCK_TOKEN`. Team members can join your MotherDuck organisation and use the existing shares, then go straight to step 7.
 3. Put the raw data into a local `data/` folder:
    - the radar CSV files in `data/Kiirustablood_arhiiv_2/` (one file per sign; the file name is the sign label),
    - `TV_kiirustabloo.csv`,
