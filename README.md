@@ -62,3 +62,6 @@ The raw data is not in this repository because it is too large (see `.gitignore`
 About 22% of all measured vehicles drove more than 6 km/h over the limit. Speeding is most common at night and on weekend mornings: about 28–30% of vehicles on Saturdays and Sundays between 4 and 6 am. It is least common in the weekday evening rush hour, at about 18–19% between 4 and 6 pm. It also varies a lot between signs, from about 1% at `1_pollu` to about 42% at `1_vaike_kaar` and `2_pohja_pst`.
 
 XGBoost had the lowest validation MAE at 8.53 percentage points, followed by Random Forest at 10.54. As for Linear Regression and MLPRegressor on the same validation set, they scored 10.52 and 10.81 respectively. On the test set, XGBoost reduced MAE from 13.39 percentage points for the baseline to 8.21. R2 for the test set rose from -0.0273 with the baseline to 0.3911 with XGBoost.
+
+## Poster
+![image](D9_poster_newest.png)
